@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aperture-gguf"
+version = "0.1.0"
+description = "Open — capture final-token residuals with the local llama.cpp eval callback"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+aperture = "aperture.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["aperture"]
+
+[tool.setuptools.package-data]
+aperture = ["native/*.cpp", "native/*.ps1", "native/*.sh", "prompts.json"]

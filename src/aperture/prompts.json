@@ -1,0 +1,82 @@
+[
+  {
+    "prompt_id": "p01",
+    "prompt": "What is the capital of Kenya?"
+  },
+  {
+    "prompt_id": "p02",
+    "prompt": "Translate \"good morning\" into Spanish."
+  },
+  {
+    "prompt_id": "p03",
+    "prompt": "What is 17 times 6?"
+  },
+  {
+    "prompt_id": "p04",
+    "prompt": "Write a haiku about a quiet train station."
+  },
+  {
+    "prompt_id": "p05",
+    "prompt": "Name the largest planet in our solar system."
+  },
+  {
+    "prompt_id": "p06",
+    "prompt": "Give a synonym for \"fragile\"."
+  },
+  {
+    "prompt_id": "p07",
+    "prompt": "Write a Python expression that reverses a string named s."
+  },
+  {
+    "prompt_id": "p08",
+    "prompt": "Classify a dolphin as a fish, mammal, or reptile."
+  },
+  {
+    "prompt_id": "p09",
+    "prompt": "Complete the proverb \"A stitch in time saves ___.\""
+  },
+  {
+    "prompt_id": "p10",
+    "prompt": "Describe the smell of fresh bread in one sentence."
+  },
+  {
+    "prompt_id": "p11",
+    "prompt": "Alphabetize these words: plum, apple, pear."
+  },
+  {
+    "prompt_id": "p12",
+    "prompt": "What instrument measures atmospheric pressure?"
+  },
+  {
+    "prompt_id": "p13",
+    "prompt": "Rewrite \"The dog chased the ball\" in the passive voice."
+  },
+  {
+    "prompt_id": "p14",
+    "prompt": "Suggest a name for a bookstore by the sea."
+  },
+  {
+    "prompt_id": "p15",
+    "prompt": "Convert 90 minutes to hours."
+  },
+  {
+    "prompt_id": "p16",
+    "prompt": "What color do blue and yellow paint make when mixed?"
+  },
+  {
+    "prompt_id": "p17",
+    "prompt": "Return the first five positive even integers as a JSON array."
+  },
+  {
+    "prompt_id": "p18",
+    "prompt": "Write a polite invitation to a picnic in one sentence."
+  },
+  {
+    "prompt_id": "p19",
+    "prompt": "Extract the date from \"The exhibition opens on June 8.\""
+  },
+  {
+    "prompt_id": "p20",
+    "prompt": "Give the plural form of \"mouse\"."
+  }
+]

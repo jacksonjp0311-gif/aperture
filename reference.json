@@ -1,0 +1,123 @@
+{
+  "status": "Open",
+  "date": "2026-12-06",
+  "platform": "Windows x64, Vulkan, AMD Radeon 8060S",
+  "llama_cpp_revision": "1579b02545274244eb159d204218d8dfab37baf0",
+  "build": "b12977",
+  "library_sha256": {
+    "llama.dll": "cb05b45b711db2a108badc576c64f27252e4ad8d570c5f83487c6728f3a18a8d",
+    "ggml.dll": "8d9e6adfdc1487c62e729402cf6f4647f2a6adf323f7fd96aaf77ff3a2b2112e",
+    "ggml-base.dll": "1197154fccbceb288ef002e27b5901b034c9c3cb2ce488e125ba26599aae6636"
+  },
+  "prompt_count": 20,
+  "prompts_sha256": "4983da5d79580aa19035f2fbd84c001bd627b557961b9d567d4c1ffa45d602e3",
+  "qwen4_gguf_sha256": {
+    "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+    "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+    "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+  },
+  "runs": [
+    {
+      "model": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+      "architecture": "qwen4exp",
+      "layers": 40,
+      "layer_spec": "all",
+      "selected_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "embedding": 2048,
+      "channels": 4,
+      "position": "last prompt token",
+      "context": 512,
+      "batch": 128,
+      "files_verified": 800,
+      "names": [
+        "l_last"
+      ],
+      "sorted_checksums_sha256": "dcd78b583f6b9a0dfdea7f03272f89d64090c74d0e3d7495491e79e1619bf110",
+      "matching_original_files": 800
+    },
+    {
+      "model": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+      "architecture": "qwen4exp",
+      "layers": 40,
+      "layer_spec": "early,middle,late",
+      "selected_layers": [
+        0,
+        20,
+        39
+      ],
+      "embedding": 2048,
+      "channels": 4,
+      "position": "last prompt token",
+      "context": 512,
+      "batch": 128,
+      "files_verified": 60,
+      "names": [
+        "l_last"
+      ],
+      "sorted_checksums_sha256": "55ed8da624660e90f3b9f52d6beecef8d1e50a7732d53e4569ced991b56fb2aa",
+      "matching_original_files": 60
+    },
+    {
+      "model": "Qwen3.6-35B-A3B-Q4_K_M.gguf",
+      "architecture": "qwen35moe",
+      "layers": 40,
+      "layer_spec": "early,middle,late",
+      "selected_layers": [
+        0,
+        20,
+        39
+      ],
+      "embedding": 2048,
+      "channels": 1,
+      "position": "last prompt token",
+      "context": 512,
+      "batch": 128,
+      "files_verified": 60,
+      "names": [
+        "l_out"
+      ],
+      "sorted_checksums_sha256": "d1d3a46e186ead8f87caafb9ae8c12eed468f40da7d2b7b5160fbc90b8e0e393"
+    }
+  ]
+}
